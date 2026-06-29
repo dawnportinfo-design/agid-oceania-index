@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-oceania-index",
+  "kind": "continent-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "oceania",
+  "region": null,
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-oceania-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:38:23.701Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-oceania-oceania-index",
+      "kind": "region-index",
+      "countryCode": null,
+      "countryName": null,
+      "stage": "wave-0-index",
+      "dataReady": true
+    },
+    {
+      "repository": "agid-oceania-australian-external-territories-index",
+      "kind": "region-index",
+      "countryCode": null,
+      "countryName": null,
+      "stage": "wave-0-index",
+      "dataReady": true
+    },
+    {
+      "repository": "agid-oceania-polynesia-index",
+      "kind": "region-index",
+      "countryCode": null,
+      "countryName": null,
+      "stage": "wave-0-index",
+      "dataReady": true
+    }
+  ]
+}

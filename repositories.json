@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-oceania-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-oceania-oceania-index",
+      "kind": "region-index",
+      "region": "oceania",
+      "stage": "wave-0-index",
+      "githubCreateNow": true,
+      "dataReady": true,
+      "creationRationale": "Region indexes can publish repository pointers, source policy, postal status, and conformance status without raw address data.",
+      "description": "AGID Oceania index for Oceania country and territory repository coordination."
+    },
+    {
+      "repository": "agid-oceania-australian-external-territories-index",
+      "kind": "region-index",
+      "region": "australian_external_territories",
+      "stage": "wave-0-index",
+      "githubCreateNow": true,
+      "dataReady": true,
+      "creationRationale": "Region indexes can publish repository pointers, source policy, postal status, and conformance status without raw address data.",
+      "description": "AGID Australian External Territories index for Oceania country and territory repository coordination."
+    },
+    {
+      "repository": "agid-oceania-polynesia-index",
+      "kind": "region-index",
+      "region": "polynesia",
+      "stage": "wave-0-index",
+      "githubCreateNow": true,
+      "dataReady": true,
+      "creationRationale": "Region indexes can publish repository pointers, source policy, postal status, and conformance status without raw address data.",
+      "description": "AGID Polynesia index for Oceania country and territory repository coordination."
+    }
+  ]
+}
